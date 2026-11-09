@@ -1,0 +1,210 @@
+======================================== AUDIT REPORT — CICIDS-2017 ========================================
+
+SECTION 1 : DATASETS CONFIGURATION 
+
+Number of datasets : 8
+Thursday-WorkingHours-Afternoon-Infilteration : (288602, 80) (212.75 MB)
+Monday-WorkingHours : (529918, 80) (377.51 MB)
+Friday-WorkingHours-Morning : (191033, 80) (137.54 MB)
+Friday-WorkingHours-Afternoon-PortScan : (286467, 80) (209.57 MB)
+Friday-WorkingHours-Afternoon-DDos : (225745, 80) (163.80 MB)
+Tuesday-WorkingHours : (445909, 80) (318.15 MB)
+Wednesday-workingHours : (692703, 80) (496.06 MB)
+Thursday-WorkingHours-Morning-WebAttacks : (170366, 80) (124.89 MB)
+Combined Dataset: (2830743, 80) (2040.29) MB
+
+SECTION 2 : CROSS DATASET CONSISTENCY
+
+1. Column Check
+No column mismatch in Thursday-WorkingHours-Afternoon-Infilteration
+No column mismatch in Monday-WorkingHours
+No column mismatch in Friday-WorkingHours-Morning
+No column mismatch in Friday-WorkingHours-Afternoon-PortScan
+No column mismatch in Friday-WorkingHours-Afternoon-DDos
+No column mismatch in Tuesday-WorkingHours
+No column mismatch in Wednesday-workingHours
+No column mismatch in Thursday-WorkingHours-Morning-WebAttacks
+
+2. Data Type Check
+DATASET: Thursday-WorkingHours-Afternoon-Infilteration
+ - No data type mismatch for any column
+DATASET: Monday-WorkingHours
+ - No data type mismatch for any column
+DATASET: Friday-WorkingHours-Morning
+ - No data type mismatch for any column
+DATASET: Friday-WorkingHours-Afternoon-PortScan
+ - No data type mismatch for any column
+DATASET: Friday-WorkingHours-Afternoon-DDos
+ - No data type mismatch for any column
+DATASET: Tuesday-WorkingHours
+ - No data type mismatch for any column
+DATASET: Wednesday-workingHours
+ - No data type mismatch for any column
+DATASET: Thursday-WorkingHours-Morning-WebAttacks
+ - No data type mismatch for any column
+
+3. Constant Feature Check
+Dataset: Thursday-WorkingHours-Afternoon-Infilteration
+Constant columns found: 8
+ - Bwd PSH Flags
+ - Bwd URG Flags
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Monday-WorkingHours
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Friday-WorkingHours-Morning
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Friday-WorkingHours-Afternoon-PortScan
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Friday-WorkingHours-Afternoon-DDos
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Tuesday-WorkingHours
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Wednesday-workingHours
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+Dataset: Thursday-WorkingHours-Morning-WebAttacks
+Constant columns found: 10
+ - Bwd PSH Flags
+ - Fwd URG Flags
+ - Bwd URG Flags
+ - CWE Flag Count
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+DATASET: COMBINED DATASET
+Constant columns found: 8
+ - Bwd PSH Flags
+ - Bwd URG Flags
+ - Fwd Avg Bytes/Bulk
+ - Fwd Avg Packets/Bulk
+ - Fwd Avg Bulk Rate
+ - Bwd Avg Bytes/Bulk
+ - Bwd Avg Packets/Bulk
+ - Bwd Avg Bulk Rate
+
+SECTION 3 : DATASET STRUCTURE & COMPOSITION
+
+1. Dataset Structure
+Dataset shape: (2830743, 80)
+# rows: 2830743, # columns: 80
+
+No duplicate feature found
+
+# Numerical features: 78
+# Categorical feature: 2
+ - Label (target feature)
+ - source_file
+
+2. Feature Composition
+Infinite Value Feature
+ - Flow Bytes/s
+ - Flow Packets/s
+
+Invalid Value Feature
+Feature with invalid values found: 13
+ - Flow Duration
+ - Flow Bytes/s
+ - Flow Packets/s
+ - Flow IAT Mean
+ - Flow IAT Max
+ - Flow IAT Min
+ - Fwd IAT Min
+ - Fwd Header Length
+ - Bwd Header Length
+ - Fwd Header Length.1
+ - Init_Win_bytes_forward
+ - Init_Win_bytes_backward
+ - min_seg_size_forward
+
+3. Target Composition
+# Unique Label values: 15: 2830743
+ - BENIGN: 2273097 (80.3004%)
+ - Infiltration: 36 (0.0013%)
+ - Bot: 1966 (0.0695%)
+ - PortScan: 158930 (5.6144%)
+ - DDoS: 128027 (4.5227%)
+ - FTP-Patator: 7938 (0.2804%)
+ - SSH-Patator: 5897 (0.2083%)
+ - DoS slowloris: 5796 (0.2048%)
+ - DoS Slowhttptest: 5499 (0.1943%)
+ - DoS Hulk: 231073 (8.1630%)
+ - DoS GoldenEye: 10293 (0.3636%)
+ - Heartbleed: 11 (0.0004%)
+ - Web Attack � Brute Force: 1507 (0.0532%)
+ - Web Attack � XSS: 652 (0.0230%)
+ - Web Attack � Sql Injection: 21 (0.0007%)
