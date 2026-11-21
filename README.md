@@ -61,8 +61,6 @@ Models will be evaluated using appropriate classification metrics, including:
 - NumPy
 - Pandas
 - Matplotlib
-- Seaborn
-- Scikit-learn
 
 ## Project Status
 
