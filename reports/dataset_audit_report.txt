@@ -3,15 +3,15 @@
 SECTION 1 : DATASETS CONFIGURATION 
 
 Number of datasets : 8
-Thursday-WorkingHours-Afternoon-Infilteration : (288602, 80) (212.75 MB)
-Monday-WorkingHours : (529918, 80) (377.51 MB)
-Friday-WorkingHours-Morning : (191033, 80) (137.54 MB)
-Friday-WorkingHours-Afternoon-PortScan : (286467, 80) (209.57 MB)
-Friday-WorkingHours-Afternoon-DDos : (225745, 80) (163.80 MB)
-Tuesday-WorkingHours : (445909, 80) (318.15 MB)
-Wednesday-workingHours : (692703, 80) (496.06 MB)
-Thursday-WorkingHours-Morning-WebAttacks : (170366, 80) (124.89 MB)
-Combined Dataset: (2830743, 80) (2040.29) MB
+Thursday-WorkingHours-Afternoon-Infilteration : (288602, 80) (190.22 MB)
+Monday-WorkingHours : (529918, 80) (336.13 MB)
+Friday-WorkingHours-Morning : (191033, 80) (122.63 MB)
+Friday-WorkingHours-Afternoon-PortScan : (286467, 80) (187.20 MB)
+Friday-WorkingHours-Afternoon-DDos : (225745, 80) (146.18 MB)
+Tuesday-WorkingHours : (445909, 80) (283.34 MB)
+Wednesday-workingHours : (692703, 80) (441.97 MB)
+Thursday-WorkingHours-Morning-WebAttacks : (170366, 80) (111.51 MB)
+Combined Dataset: (2830743, 80) (1819.19) MB
 
 SECTION 2 : CROSS DATASET CONSISTENCY
 
@@ -64,17 +64,17 @@ Constant columns found: 8
 
 4. Invalid Feature Value Check
 Feature that have invalid values: 11
- - Flow Duration
- - Flow IAT Max
- - min_seg_size_forward
- - Flow IAT Min
  - Flow Packets/s
- - Fwd Header Length
- - Fwd Header Length.1
+ - Flow Duration
  - Flow Bytes/s
  - Bwd Header Length
- - Fwd IAT Min
+ - min_seg_size_forward
  - Flow IAT Mean
+ - Flow IAT Max
+ - Fwd IAT Min
+ - Fwd Header Length.1
+ - Flow IAT Min
+ - Fwd Header Length
 
 SECTION 3 : DATASET STRUCTURE & COMPOSITION
 
@@ -90,7 +90,7 @@ No duplicate feature found
  - source_file
 
 2. Target Composition
-# Unique Label values: 15: 2830743
+# Unique Label values: 15 (2830743)
  - BENIGN: 2273097 (80.3004%)
  - Infiltration: 36 (0.0013%)
  - Bot: 1966 (0.0695%)
