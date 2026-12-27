@@ -1,39 +1,38 @@
 from pathlib import Path
 import fastparquet
-import pyarrow
 import pandas as pd
 
 try : 
-    CURRENT_DIR = Path(__file__).resolve().parent
-    PROJECT_DIR = CURRENT_DIR.parent
-    DATA_DIR  = Path(PROJECT_DIR) / "data"
+    current_dir = Path(__file__).resolve().parent
+    project_dir = current_dir.parent
+    data_dir  = Path(project_dir) / "data"
 
 except Exception as e:
     print(f"Error while loading {e}")
 
-RAW_DATA_DIR = Path(DATA_DIR) / "raw"
-DATASETS = []
+raw_data_dir = Path(data_dir) / "raw"
+datasets = []
 
-print(f"{"="*15} Loading from {RAW_DATA_DIR} {"="*15}\n")
+print(f"{"="*15} Loading from {raw_data_dir} {"="*15}\n")
 
-for path in RAW_DATA_DIR.glob("*.csv"):
+for path in raw_data_dir.glob("*.csv"):
     try:
-        DATASET = pd.read_csv(path)
-        DATASET.columns = DATASET.columns.str.strip()
-        DATASET["source_file"] = path.name.split('.')[0]
+        df = pd.read_csv(path)
+        df.columns = df.columns.str.strip()
+        df["source_file"] = path.name.split('.')[0]
         print(f"Loaded {path.parts[-1]}")
-        DATASETS.append(DATASET)
+        datasets.append(df)
     except Exception as e:
         print(f"Error while loading {path.name}: {e}")
 
-COMBINED_DATASET = pd.concat(DATASETS, ignore_index=True)
+merged_df = pd.concat(datasets, ignore_index=True)
 
 try:
-    INTERIM_DATASET_PATH = Path(DATA_DIR) / "interim"
-    INTERIM_DATASET_PATH.mkdir(parents=True, exist_ok=True)
-    COMBINED_DATASET.to_parquet(INTERIM_DATASET_PATH/"combined_dataset.parquet", index=False)
+    interim_data_dir = Path(data_dir) / "interim"
+    interim_data_dir.mkdir(parents=True, exist_ok=True)
+    merged_df.to_parquet(interim_data_dir/"merged_df.parquet", index=False)
 
 except Exception as e:
     print(f"Error while saving the combined dataset: {e}")
 
-print(f"\nCombined dataset saved at {INTERIM_DATASET_PATH/'combined_dataset.parquet'}")
+print(f"\Merged dataset saved at {interim_data_dir/'merged_df.parquet'}")
