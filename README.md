@@ -25,17 +25,15 @@ The dataset contains network traffic records representing benign activities and 
 
 ```text
 NIDS/
-├── configs/
+├── artifact/
 ├── data/
 │   ├── raw/
-│   ├── interim/
-│   ├── processed/
-│   └── splits/
+│   ├── interim/ 
+│   └── processed/
 ├── notebooks/
 ├── src/
 │   └── nids/
-├── tests/
-├── reports/
+├── results/
 ├── models/
 ├── requirements.txt
 └── README.md
